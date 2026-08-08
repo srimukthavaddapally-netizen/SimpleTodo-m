@@ -1,0 +1,33 @@
+/* Write your CSS here */
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffc2a0;
+  padding: 32px 16px;
+}
+
+.card-container {
+  width: 100%;
+  max-width: 600px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 32px 24px;
+}
+
+.heading {
+  color: #ff8542;
+  font-family: 'Roboto';
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.todos-list {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
